@@ -50,5 +50,5 @@ All tables and figures are saved in
 - `code/`: numbered analysis scripts and dependency setup.
 - `data/`: archived data, [source information and download instructions](data/SOURCES.md).
 - `results/reference/`: archived outputs used for validation.
-- `validation/`: saved verification records; see [VALIDATION.md](VALIDATION.md).
+
 
