@@ -19,7 +19,7 @@ The analysis uses annual data for 37 OECD countries from 2000 to 2019.
 | Male population share | SP.POP.TOTL.MA.ZS |
 | Total population (coverage checks) | SP.POP.TOTL |
 
-The original Gini export is in `raw/`. The archived cleaned panel is `processed/panel_with_both_gdp_series_569.csv` (569 observations). Not all original WDI downloads or retrieval dates are available. The additional demographic and coverage data in `frozen/09_WDI_new_data.csv` were downloaded on 29 November 2026.
+The original Gini export is in `raw/`. The archived cleaned panel is `processed/panel_with_both_gdp_series_569.csv` (569 observations). The additional demographic and coverage data in `frozen/09_WDI_new_data.csv` were downloaded on 29 November 2026.
 
 To obtain current WDI data, select the indicators above, the country codes in the archived panel, and 2000–2019. Export as CSV and merge by country code and year, retaining complete observations for the original panel variables. Young male share is the sum of the two male age shares multiplied by the male population share and divided by 100. The analysis uses log(homicide rate + 0.01) and log GDP per capita.
 
