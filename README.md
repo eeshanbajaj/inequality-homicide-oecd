@@ -9,7 +9,7 @@ This repository contains the data and code for my research paper on income inequ
 - `code/`: analysis and replication scripts.
 - `data/`: archived datasets and source documentation (`data/SOURCES.md`).
 - `results/reference/`: reference results.
-- `paper/`: research paper.
+  
 
 ## Replication
 
@@ -35,10 +35,9 @@ Use R and Python 3.12. The full pipeline was tested with R 4.5.2 on macOS.
    source("code/run_all.R")
    ```
 
-A successful run ends with `PASS: R outputs validated and exhibits rebuilt.` All 12 tables and two figures are generated in `results/generated/exhibits/`.
+
 
 ## Data and validation
 
-Data are from the World Bank World Development Indicators and OECD Income Distribution Database. Replication uses archived inputs, including the cleaned World Bank panel, rather than downloading new data. See `data/SOURCES.md` for provenance and applicable reuse terms.
+Data are from the World Bank World Development Indicators and OECD Income Distribution Database. Replication uses archived inputs, including the cleaned World Bank panel, rather than downloading new data. 
 
-The full pipeline passed on the author's computer on 6 December 2026. See `VALIDATION.md` for the validation record and remaining limitations; a clean installation on a second machine has not yet been tested.
