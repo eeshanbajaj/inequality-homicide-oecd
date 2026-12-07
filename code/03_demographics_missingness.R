@@ -1,6 +1,4 @@
-# ECON 899 revision: young male population and missing-data audit.
-# Frozen WDI vintage; no API downloads. Original inputs are never overwritten.
-# Run from repository root.
+
 
 p <- read.csv("data/processed/panel_with_both_gdp_series_569.csv", stringsAsFactors=FALSE)
 a <- read.csv("data/processed/oecd_wb_preferred_annual_351.csv", stringsAsFactors=FALSE)
