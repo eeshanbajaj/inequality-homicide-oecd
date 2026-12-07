@@ -23,6 +23,3 @@ the following command in your terminal:
 - `results/reference/`: archived outputs used for validation.
 - `validation/`: saved verification records; see [VALIDATION.md](VALIDATION.md).
 
-## Data
-
-Sources: World Bank World Development Indicators and OECD Income Distribution Database. Exact replication starts from archived analytical inputs because not all historical raw World Bank extracts are available. Instructions for obtaining current raw data are in `data/SOURCES.md`; updated source vintages may yield different results. The original pipeline passed on macOS (R 4.5.2, Python 3.12); the reorganized entry point should be retested before release.
