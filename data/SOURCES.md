@@ -36,4 +36,3 @@ Redistribution is market minus disposable Gini; proportional redistribution is t
 The master script uses the archived inputs for exact numerical replication. Fresh downloads may differ because of data revisions; the original WDI panel cannot be fully reconstructed from the available raw files.
 
 Data reuse is subject to the [World Bank](https://www.worldbank.org/ext/en/legal/terms-conditions/datasets) and [OECD](https://www.oecd.org/en/about/terms-conditions.html) terms.
-sources. The archived cleaned panel is the input to the exact replication pipeline. No fresh-download script is run by the master program, to avoid silently changing the results.
