@@ -1,0 +1,23 @@
+\begin{table}[!htbp]
+\centering
+\caption{Data source and sample comparisons}
+\label{tab:a2_source}
+\small
+\setlength{\tabcolsep}{4.5pt}
+\begin{tabular}{lrrrrr}
+\toprule
+Source / sample & Country means & Pooled & TWFE & Countries & Years \\
+\midrule
+Full WB & 0.0723*** & 0.0701*** & -0.0213 & 36 & 568 \\
+ & (0.0252) & (0.0164) & (0.0218) &  &  \\
+Common WB & 0.0747** & 0.0656*** & -0.0370 & 30 & 351 \\
+ & (0.0275) & (0.0167) & (0.0373) &  &  \\
+Common OECD disposable & 0.0740** & 0.0667*** & -0.0339 & 30 & 351 \\
+ & (0.0278) & (0.0172) & (0.0388) &  &  \\
+Common OECD market & 0.0726** & 0.0572*** & -0.0169 & 30 & 351 \\
+ & (0.0303) & (0.0203) & (0.0189) &  &  \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{0.98\linewidth}\footnotesize Young male specification, PPP GDP. Full WB uses main 568-row sample; common models use the 351 matched OECD rows. Country means HC3; panel CR1 clustered by country. Independent Python estimation; common cross-section agrees with R Script 10. Independent R comparison is provided by script 12. * p<0.10, ** p<0.05, *** p<0.01.\end{minipage}
+\end{table}

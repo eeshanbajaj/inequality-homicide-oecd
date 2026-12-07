@@ -1,3 +1,1 @@
-# Final manuscript
-
-Add the **final** paper PDF here once the supervisor-approved version is ready. Avoid publishing multiple confusing drafts. If the paper is under anonymous review, check the applicable anonymity policy before linking a named public repository.
+Place the final submitted manuscript here as `MA_research_paper.pdf`. No older draft is included because the final edits have not been provided.

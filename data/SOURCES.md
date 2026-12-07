@@ -1,21 +1,37 @@
-# Data sources, processing, and reuse
+# Data sources and provenance
 
-1. **World Bank, World Development Indicators (WDI)** — https://databank.worldbank.org/source/world-development-indicators / https://data.worldbank.org/
-   - Intentional homicide rate (per 100,000 people); WDI Gini index. These appear in `processed/homicide_gini_oecd_2000_2019.csv`.
-   - Controls in the original controlled regressions: GDP per capita measured using `NY.GDP.PCAP.PP.KD` (PPP-adjusted constant international dollars) for controlled pooled OLS and fixed-effects regressions, and `NY.GDP.PCAP.KD` (constant US dollars) for within–between analysis, unemployment (`SL.UEM.TOTL.ZS`), urbanization (`SP.URB.TOTL.IN.ZS`), and working-age population share (`SP.POP.1564.TO.ZS`). Both GDP series are preserved in `processed/panel_with_both_gdp_series_569.csv` and the exact original specifications are documented in `code/03_panel_models.R`. The difference should be explained in the paper; it is not a new harmonized specification.
-   - World Bank data licensing: https://www.worldbank.org/ext/en/legal/terms-conditions/datasets (typically CC BY 4.0 plus World Bank additional terms).
+## World Bank World Development Indicators (WDI)
 
-2. **OECD Income Distribution Database (IDD)** — https://www.oecd.org/en/data/datasets/income-and-wealth-distribution-database.html
-   - Market-income Gini (`INC_MRKT_GINI`) and disposable-income Gini (`INC_DISP_GINI`). OECD measurements were converted from the 0–1 to the 0–100 scale. Redistribution in Gini points = market minus disposable Gini.
-   - The 30-country processed file contains matched country averages, not raw OECD IDD downloads. Matched-year coverage is recorded in `paired_years`.
-   - OECD data terms: https://www.oecd.org/en/about/terms-conditions.html
+- https://databank.worldbank.org/source/world-development-indicators
+- Source terms: https://www.worldbank.org/ext/en/legal/terms-conditions/datasets
+- `processed/panel_with_both_gdp_series_569.csv`: archived cleaned World Bank panel, 2000–2019. Earlier cleaned core export: `homicide_gini_oecd_2000_2019.csv`. Original raw extracts and dates for every series are not available. Do not replace the panel with a fresh download for exact replication.
+- `raw/API_SI.POV.GINI_DS2_en_csv_v2_4589.zip`: original WDI Gini export used for missingness diagnosis.
+- `frozen/09_WDI_new_data.csv`: WDI demographic and diagnostic snapshot downloaded on **2026-11-29**; date recorded in the adjacent text file. It is not used to replace original homicide or GDP values.
 
-## Sampling notes
+| Variable | WDI indicator / construction |
+|---|---|
+| homicide_rate | VC.IHR.PSRC.P5, intentional homicides per 100,000 |
+| gini | SI.POV.GINI, scale 0–100; income or consumption distribution, not uniformly market/disposable |
+| gdp_pc_ppp | NY.GDP.PCAP.PP.KD, constant PPP international dollars |
+| gdp_per_capita | NY.GDP.PCAP.KD, constant US dollars (sensitivity comparison) |
+| unemployment_rate | SL.UEM.TOTL.ZS |
+| urbanization_rate | SP.URB.TOTL.IN.ZS |
+| working_age_share | SP.POP.1564.TO.ZS (ages 15–64) |
+| young_male_share | (SP.POP.1519.MA.5Y + SP.POP.2024.MA.5Y) × SP.POP.TOTL.MA.ZS / 100 |
+| pop_total | SP.POP.TOTL, missingness diagnostic only |
+| log_homicide | Natural log of homicide rate + 0.01 |
+| log_gdp_pc_ppp, log_gdp_per_capita | Natural log of the corresponding GDP measure |
 
-- Study period: 2000–2019.
-- Main WDI homicide × WDI Gini panel: 569 matched observations from 37 OECD countries.
-- Institutional cross-section: 30 countries with at least five matched country-years; 351 country-years underlying country averages.
-- For institutional models, mean log homicide is the mean of year-level `log(homicide_rate + 0.01)`. Do not replace it with `log(mean(homicide_rate) + 0.01)`.
-- Sample data were supplied as processed exports from the researcher's original RStudio session. They are not a guarantee that a fresh WDI/OECD download will be byte-for-byte identical, because source databases are revised.
+## OECD Income Distribution Database (IDD)
 
-If you add a raw-data archive later, record the exact retrieval date and source metadata. Respect the licensing terms of each provider; a source-data license should not be silently replaced with a license for the researcher's code.
+- https://www.oecd.org/en/data/datasets/income-and-wealth-distribution-database.html
+- Source terms: https://www.oecd.org/en/about/terms-conditions.html
+- `raw/oecd_idd_2026-09-16.csv` is the supplied export originally named `OECD.WISE.INE,DSD_WISE_IDD@DF_IDD,,filtered,2026-09-16 01-27-52.csv`.
+- Filter 2000–2019, total population (`AGE=_T`), current definition (`DEFINITION=D_CUR`), `METH2012`, scale `0_TO_1`; measures `INC_MRKT_GINI` and `INC_DISP_GINI`. Multiply by 100, require both measures, merge with the original panel by ISO3 and year. This yields 359 matched observations; the minimum five matched years per country yields 351. `code/check_inputs.py` reconstructs the matching and checks both archived files.
+- `redistribution_abs = gini_market - gini_disposable`; `redistribution_rel = 100 * redistribution_abs / gini_market`. Country averages of annual values are used.
+
+## Coverage and source-vintage caveats
+
+37 × 20 = 740 potential panel country-years; 569 included, 98 missing original Gini, 73 other exclusions. In the later WDI vintage all 73 lack homicide data; the original exclusion reasons cannot be definitively established. Data availability is not assumed to be random.
+
+These are source-data copies and derived datasets. Attribution is required and provider-specific reuse terms apply. Confirm permissions before public redistribution. The exact constant-price base year of the archived GDP series has not been recovered from the original download metadata; do not assert it without checking that metadata.

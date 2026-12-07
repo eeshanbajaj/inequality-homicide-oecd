@@ -1,0 +1,9 @@
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+.DS_Store
+__pycache__/
+.venv/
+results/generated/
+results/reference_rebuild/

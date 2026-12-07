@@ -1,0 +1,12 @@
+Verified dataset counts, merge, country means, baseline result agreement, and nine common cross-section Python/R comparisons.
+within_gini_sd                   1.376635
+between_country_mean_gini_sd     6.853830
+figure1_r_log                    0.787673
+figure1_r_levels                 0.714741
+matched_wb_disposable_r          0.964175
+matched_wb_market_r              0.491203
+redistribution_min_annual        2.300000
+redistribution_max_annual       27.917412
+redistribution_min_country       3.280000
+redistribution_max_country      23.210721
+dtype: float64

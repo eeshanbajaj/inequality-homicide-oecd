@@ -1,0 +1,43 @@
+\begin{table}[!htbp]
+\centering
+\caption{Market inequality, disposable inequality and redistribution}
+\label{tab:redistribution}
+\small
+\setlength{\tabcolsep}{4.5pt}
+\begin{tabular}{lrrrr}
+\toprule
+Model / term & No controls & Working age & Young males & Both \\
+\midrule
+A. Market Gini only &  &  &  &  \\
+Market Gini & 0.0777** & 0.0684* & 0.0726** & 0.0590 \\
+ & (0.0305) & (0.0359) & (0.0303) & (0.0350) \\
+R-squared & 0.188 & 0.525 & 0.582 & 0.617 \\
+\addlinespace[3pt]
+B. Disposable Gini only &  &  &  &  \\
+Disposable Gini & 0.0926*** & 0.0836*** & 0.0740** & 0.0716** \\
+ & (0.0200) & (0.0259) & (0.0278) & (0.0280) \\
+R-squared & 0.489 & 0.653 & 0.616 & 0.693 \\
+\addlinespace[3pt]
+C. Market Gini and redistribution &  &  &  &  \\
+Market Gini & 0.1108*** & 0.0892** & 0.0925*** & 0.0788** \\
+ & (0.0281) & (0.0342) & (0.0324) & (0.0360) \\
+Redistribution & -0.0837*** & -0.0783*** & -0.0541* & -0.0642** \\
+ & (0.0219) & (0.0262) & (0.0303) & (0.0283) \\
+R-squared & 0.507 & 0.654 & 0.640 & 0.696 \\
+\addlinespace[3pt]
+D. Market and disposable Gini &  &  &  &  \\
+Market Gini & 0.0271 & 0.0109 & 0.0384 & 0.0147 \\
+ & (0.0297) & (0.0304) & (0.0299) & (0.0309) \\
+Disposable Gini & 0.0837*** & 0.0783*** & 0.0541* & 0.0642** \\
+ & (0.0219) & (0.0262) & (0.0303) & (0.0283) \\
+R-squared & 0.507 & 0.654 & 0.640 & 0.696 \\
+\addlinespace[3pt]
+Economic controls & No & Yes & Yes & Yes \\
+Working-age share & No & Yes & No & Yes \\
+Young male share & No & No & Yes & Yes \\
+Countries & 30 & 30 & 30 & 30 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{0.98\linewidth}\footnotesize Separate unweighted cross-sectional OLS models by panel and column. Outcome: mean annual log(homicide rate + 0.01). All models use the same 30 countries and 351 matched country-years. HC3 standard errors in parentheses; t inference with residual degrees of freedom. Economic controls as in Table 2. Panel D tests the restriction that the two coefficients in Panel C sum to zero (market coefficient in Panel D). * p<0.10, ** p<0.05, *** p<0.01.\end{minipage}
+\end{table}

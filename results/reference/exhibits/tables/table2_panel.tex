@@ -1,0 +1,35 @@
+\begin{table}[!htbp]
+\centering
+\caption{Inequality and homicide: pooled, fixed-effects and within-between estimates}
+\label{tab:panel}
+\small
+\setlength{\tabcolsep}{4.5pt}
+\begin{tabular}{lrrrr}
+\toprule
+Estimator / term & No controls & Working age & Young males & Both \\
+\midrule
+Pooled OLS & 0.1108*** & 0.0877*** & 0.0701*** & 0.0699*** \\
+ & (0.0146) & (0.0165) & (0.0164) & (0.0170) \\
+\addlinespace[3pt]
+Two-way FE & -0.0104 & -0.0154 & -0.0213 & -0.0167 \\
+ & (0.0214) & (0.0207) & (0.0218) & (0.0204) \\
+\addlinespace[3pt]
+Between-country & 0.1168*** & 0.0953*** & 0.0727*** & 0.0702*** \\
+ & (0.0146) & (0.0189) & (0.0208) & (0.0221) \\
+\addlinespace[3pt]
+Within-country & -0.0104 & -0.0154 & -0.0213 & -0.0167 \\
+ & (0.0207) & (0.0201) & (0.0212) & (0.0199) \\
+\addlinespace[3pt]
+Between minus within & 0.1272*** & 0.1107*** & 0.0940*** & 0.0869** \\
+ & (0.0257) & (0.0290) & (0.0335) & (0.0340) \\
+\addlinespace[3pt]
+Economic controls & No & Yes & Yes & Yes \\
+Working-age share & No & Yes & No & Yes \\
+Young male share & No & No & Yes & Yes \\
+Observations & 568 & 568 & 568 & 568 \\
+Countries & 36 & 36 & 36 & 36 \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{0.98\linewidth}\footnotesize Each estimator row represents a separate model; the last coefficient row is a linear contrast in the within-between model. Outcome: log(homicide rate + 0.01). Pooled and TWFE include year effects; TWFE also includes country effects. Within-between uses country means and deviations, including country-centred year indicators. Economic controls: log real PPP GDP per capita, unemployment and urbanization. Country-clustered CR1 standard errors (all fitted parameters counted) in parentheses; t inference with 35 degrees of freedom. * p<0.10, ** p<0.05, *** p<0.01.\end{minipage}
+\end{table}

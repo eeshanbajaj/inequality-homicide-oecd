@@ -1,0 +1,16 @@
+Estimator / term,No controls,Working age,Young males,Both
+Pooled OLS,0.1108***,0.0877***,0.0701***,0.0699***
+,(0.0146),(0.0165),(0.0164),(0.0170)
+Two-way FE,-0.0104,-0.0154,-0.0213,-0.0167
+,(0.0214),(0.0207),(0.0218),(0.0204)
+Between-country,0.1168***,0.0953***,0.0727***,0.0702***
+,(0.0146),(0.0189),(0.0208),(0.0221)
+Within-country,-0.0104,-0.0154,-0.0213,-0.0167
+,(0.0207),(0.0201),(0.0212),(0.0199)
+Between minus within,0.1272***,0.1107***,0.0940***,0.0869**
+,(0.0257),(0.0290),(0.0335),(0.0340)
+Economic controls,No,Yes,Yes,Yes
+Working-age share,No,Yes,No,Yes
+Young male share,No,No,Yes,Yes
+Observations,568,568,568,568
+Countries,36,36,36,36

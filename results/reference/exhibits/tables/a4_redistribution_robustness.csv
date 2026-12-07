@@ -1,0 +1,21 @@
+Specification,Market Gini,Redistribution,Countries,Years
+minimum matched years 1,0.0836**,-0.0614*,33,359
+,(0.0340),(0.0322),,
+minimum matched years 5,0.0925***,-0.0541*,30,351
+,(0.0324),(0.0303),,
+minimum matched years 7,0.0939**,-0.0804**,26,329
+,(0.0382),(0.0370),,
+relative redistribution,0.0755**,-0.0224,30,351
+,(0.0295),(0.0149),,
+absolute redistribution,0.0925***,-0.0541*,30,351
+,(0.0324),(0.0303),,
+exclude homicide extremes ISL,0.0796**,-0.0446,29,337
+,(0.0329),(0.0312),,
+exclude homicide extremes CRI,0.0879**,-0.0507,29,341
+,(0.0381),(0.0339),,
+exclude homicide extremes ISL+CHE,0.0789**,-0.0463,28,326
+,(0.0340),(0.0423),,
+exclude homicide extremes LTU+CRI,0.0792*,-0.0491,28,325
+,(0.0389),(0.0351),,
+exclude homicide extremes ISL+CHE+LTU+CRI,0.0617,-0.0429,26,300
+,(0.0395),(0.0472),,

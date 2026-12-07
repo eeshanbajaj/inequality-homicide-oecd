@@ -1,0 +1,7 @@
+GDP,Demography,"Bounds [0,1]",IM interval,Infinity threshold
+USD,working age,"[-0.288, -0.086]","[-1.865, -0.053]",1.023
+USD,young male,"[-inf, +inf]","[-inf, +inf]",0.867
+USD,both,"[-inf, +inf]","[-inf, +inf]",0.855
+PPP,working age,"[-inf, +inf]","[-inf, +inf]",0.847
+PPP,young male,"[-inf, +inf]","[-inf, +inf]",0.805
+PPP,both,"[-inf, +inf]","[-inf, +inf]",0.782
