@@ -6,17 +6,16 @@ Eeshan Bajaj | MA Economics | Simon Fraser University
 
 **[Master replication script — master.R](master.R)**
 
-Use R and Python 3.12. Open `inequality-homicide-oecd.Rproj` in RStudio from the repository root. If needed, set `MA_PYTHON` to the absolute path of your Python 3.12 executable (obtain it by running `python -c "import sys; print(sys.executable)"` in that Python environment).
+This replication package uses R and Python 3.12. 
+To get started, download the repository and open 
+`inequality-homicide-oecd.Rproj` in RStudio.
 
-Run the setup once, then the master script in the R console:
+If R cannot locate the correct version of Python, 
+set `MA_PYTHON` to the path of your Python 3.12 
+installation. You can find this path by running 
+the following command in your terminal:
 
-```r
-source("code/00_setup.R")
-source("master.R")
-```
-
-The master script executes the data checks, regressions, robustness and sensitivity analyses, and exhibit generation. Successful full replication prints `PASS: R outputs validated and exhibits rebuilt.` The 12 tables and two figures are saved to `results/generated/exhibits/`.
-
+`python -c "import sys; print(sys.executable)"`
 ## Files
 
 - `code/`: numbered analysis scripts and dependency setup.
