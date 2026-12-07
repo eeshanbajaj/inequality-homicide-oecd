@@ -1,6 +1,6 @@
 # Income Inequality and Homicide Rates: Evidence from OECD Countries
 
-Eeshan Bajaj | MA Economics | Simon Fraser University
+Eeshan Bajaj | MA Economics | Simon Fraser University | ECON 899
 
 ## Replication
 
