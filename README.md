@@ -21,7 +21,7 @@ checks, tables and figures from the archived analytical inputs.
 - `code/`: analysis and replication scripts.
 - `data/`: archived datasets and source documentation (`data/SOURCES.md`).
 - `results/reference/`: reference results.
-- `paper/`: research paper.
+
 
 ## Replication
 
@@ -52,5 +52,3 @@ A successful run ends with `PASS: R outputs validated and exhibits rebuilt.` All
 ## Data and validation
 
 Data are from the World Bank World Development Indicators and OECD Income Distribution Database. Replication uses archived inputs, including the cleaned World Bank panel, rather than downloading new data. See `data/SOURCES.md` for provenance and applicable reuse terms.
-
-The full pipeline passed on the author's computer on 6 December 2026. See `VALIDATION.md` for the validation record and remaining limitations; a clean installation on a second machine has not yet been tested.
