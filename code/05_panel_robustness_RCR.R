@@ -1,6 +1,4 @@
-# ECON 899: panel robustness under all demographic choices and RCR GDP bridge.
-# Uses outputs of script 09.
-# No new downloads. Does not overwrite prior outputs.
+
 p <- read.csv("results/generated/09_panel_with_young_male.csv", stringsAsFactors=FALSE)
 a <- read.csv("results/generated/09_OECD_with_young_male.csv", stringsAsFactors=FALSE)
 base <- c("log_gdp_pc_ppp","unemployment_rate","urbanization_rate")
