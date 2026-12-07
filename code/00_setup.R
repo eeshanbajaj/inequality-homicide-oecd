@@ -1,5 +1,5 @@
 # One-time setup. Install Python 3.12 (or a compatible environment) first.
-# Run from the repository root. MA_PYTHON optionally specifies its executable.
+# Run from the repository root. 
 stopifnot(file.exists("requirements.txt"))
 py <- Sys.getenv("MA_PYTHON", unset = if (.Platform$OS.type == "windows") "python" else "python3")
 status <- system2(py, c("-c", shQuote("import sys; assert sys.version_info[:2] == (3,12), 'Use Python 3.12'")))
