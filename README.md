@@ -1,54 +1,29 @@
 # Income Inequality and Homicide Rates: Evidence from OECD Countries
 
-Eeshan Bajaj | MA Economics | Simon Fraser University | 2026
-
-This repository contains the data and code for my research paper on income inequality, redistribution and homicide across OECD countries (2000–2019).
-
-## Replication Instructions
-
-**[Master Replication Script](code/run_all.R)**
-
-After installing the required dependencies, open the 
-RStudio project and run:
-
-`source("code/run_all.R")`
-
-This script reproduces all regression results, robustness
-checks, tables and figures from the archived analytical inputs.
-
-## Files
-
-- `code/`: analysis and replication scripts.
-- `data/`: archived datasets and source documentation (`data/SOURCES.md`).
-- `results/reference/`: reference results.
-
+Eeshan Bajaj | MA Economics | Simon Fraser University
 
 ## Replication
 
-Use R and Python 3.12. The full pipeline was tested with R 4.5.2 on macOS.
+**[Master replication script — master.R](master.R)**
 
-1. Open `inequality-homicide-oecd.Rproj` in RStudio. In a terminal using Python 3.12, install the Python dependencies:
+Use R and Python 3.12. Open `inequality-homicide-oecd.Rproj` in RStudio from the repository root. If needed, set `MA_PYTHON` to the absolute path of your Python 3.12 executable (obtain it by running `python -c "import sys; print(sys.executable)"` in that Python environment).
 
-   ```bash
-   python -m pip install -r requirements.txt
-   ```
+Run the setup once, then the master script in the R console:
 
-2. Install the RCR package in the R console if it is not already installed:
+```r
+source("code/00_setup.R")
+source("master.R")
+```
 
-   ```r
-   install.packages("remotes")
-   remotes::install_github("bvkrauth/rcr", subdir = "r/rcrbounds")
-   rcrbounds::install_rcrpy()
-   ```
+The master script executes the data checks, regressions, robustness and sensitivity analyses, and exhibit generation. Successful full replication prints `PASS: R outputs validated and exhibits rebuilt.` The 12 tables and two figures are saved to `results/generated/exhibits/`.
 
-3. If necessary, set `MA_PYTHON` in R to the absolute path of the Python 3.12 executable (obtain it with `python -c "import sys; print(sys.executable)"` in the terminal). Run in the R console:
+## Files
 
-   ```r
-   source("code/run_all.R")
-   ```
+- `code/`: numbered analysis scripts and dependency setup.
+- `data/`: archived data, [source information and download instructions](data/SOURCES.md).
+- `results/reference/`: archived outputs used for validation.
+- `validation/`: saved verification records; see [VALIDATION.md](VALIDATION.md).
 
-A successful run ends with `PASS: R outputs validated and exhibits rebuilt.` All 12 tables and two figures are generated in `results/generated/exhibits/`.
+## Data
 
-## Data and validation
-
-Data are from the World Bank World Development Indicators and OECD Income Distribution Database. Replication uses archived inputs, including the cleaned World Bank panel, rather than downloading new data. See `data/SOURCES.md` for provenance and applicable reuse terms.
+Sources: World Bank World Development Indicators and OECD Income Distribution Database. Exact replication starts from archived analytical inputs because not all historical raw World Bank extracts are available. Instructions for obtaining current raw data are in `data/SOURCES.md`; updated source vintages may yield different results. The original pipeline passed on macOS (R 4.5.2, Python 3.12); the reorganized entry point should be retested before release.
