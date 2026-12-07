@@ -4,6 +4,18 @@ Eeshan Bajaj | MA Economics | Simon Fraser University | 2026
 
 This repository contains the data and code for my research paper on income inequality, redistribution and homicide across OECD countries (2000–2019).
 
+## Replication Instructions
+
+**[Master Replication Script](code/run_all.R)**
+
+After installing the required dependencies, open the 
+RStudio project and run:
+
+`source("code/run_all.R")`
+
+This script reproduces all regression results, robustness
+checks, tables and figures from the archived analytical inputs.
+
 ## Files
 
 - `code/`: analysis and replication scripts.
