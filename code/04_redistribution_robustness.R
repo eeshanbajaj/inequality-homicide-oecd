@@ -1,7 +1,7 @@
-# ECON 899: final-candidate redistribution robustness and RCR bounds.
+
 # Primary demographic control: young males 15-24 (% of total population).
 # Working age and both demographic controls are reported as alternatives.
-# Reuses the exact demographic vintage saved by script 09; no new downloads.
+
 a <- read.csv("results/generated/09_OECD_with_young_male.csv", stringsAsFactors=FALSE)
 b <- read.csv("data/processed/oecd_wb_matched_annual_359.csv", stringsAsFactors=FALSE)
 w <- read.csv("results/generated/09_WDI_new_data.csv", stringsAsFactors=FALSE)
